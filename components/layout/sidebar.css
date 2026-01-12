@@ -1,0 +1,13 @@
+.s{
+    border: 1px solid;
+    
+}
+
+.s:hover{
+    background-color: white;
+    color: black;
+    }
+
+.l:hover{
+    color: black;
+}

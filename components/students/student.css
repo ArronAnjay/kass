@@ -1,0 +1,44 @@
+.edit{
+    border:0px solid;
+    border-radius: 20;
+    padding: 5;
+    background-color: #157ddf;
+}
+
+
+.hapus{
+    border: 0px solid;
+    border-radius: 20;
+    padding: 5;
+    background-color: rgb(255, 0, 0);
+}
+
+.simpan{
+    background-color: #157ddf;
+    border: 0px solid;
+}
+
+.batal{
+    background-color: rgb(255, 0, 0);
+}
+
+.t3{
+    background-color: #157ddf;
+    border-color: #0963b8;
+}
+
+.simpan:hover{
+    background-color: #0963b8;
+}
+
+.batal:hover{
+    background-color: rgb(151, 0, 0);
+}
+
+.edit:hover{
+    background-color: #0963b8;
+}
+
+.hapus:hover{
+    background-color:rgb(151, 0, 0);
+}

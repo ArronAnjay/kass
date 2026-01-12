@@ -1,0 +1,48 @@
+.base{
+    background-color: var(--color-slate-800);
+    border-color: var(--color-slate-700);
+    border-radius: 10;
+}
+
+.b1{
+     border: 1px solid;
+    border-color: white;
+   
+}
+
+.bayar{
+    background-color: #1587f1;
+}
+
+
+.bayar:hover{
+    background-color: #0963b8;
+}
+
+.b1:hover{
+    border-color: white;
+}
+
+
+.bb{
+    border: 1px solid;
+}
+
+.bb:active{
+ background-color: aliceblue;
+}
+
+
+.bb2{
+    background-color: #1587f1;
+    border-color: #075eb1;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.bb1{
+    background-color: #1587f1;
+    border-color: #075eb1;
+    border-radius: 15px;
+    padding: 10px;
+}

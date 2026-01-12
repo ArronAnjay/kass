@@ -1,0 +1,53 @@
+.b11{
+    background-color: #1587f1;
+    border-color: #1587f1;
+    border-radius: 11;
+    padding: 5;
+}
+
+.b2{
+    background-color: rgb(255, 66, 66);
+    border-radius: 11;
+    padding: 5;
+    border-color: red;
+}
+
+.b3{
+    background-color: #1587f1;
+    border-color: #0474dd;
+}
+
+.b4{
+    background-color: rgb(255, 66, 66);
+    border-color: rgb(161, 1, 1);
+}
+
+.t2{
+    background-color: #0474dd;
+    border-color: #006ace;
+}
+
+.base{
+     backdrop-filter: blur(12px);
+     background-color: rgba(255, 255, 255, 0.1);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.b3:hover{
+    background-color: #006ace;
+    border-color: #006ace;
+}
+
+.b4:hover{
+    background-color: rgb(160, 0, 0);
+    border-color: rgb(136, 0, 0);
+}
+.b11:hover{
+    background-color: #006ace;
+    border-color: #006ace;
+}
+
+.b2:hover{
+    background-color: rgb(136, 0, 0);
+    border-color: rgb(136, 0, 0);
+}
